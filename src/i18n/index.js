@@ -16,11 +16,7 @@ const copy = {
   ],
   'campaign.next': ['Nākamais attēls', 'Next image', 'Следующее изображение'],
   'campaign.prev': ['Iepriekšējais attēls', 'Previous image', 'Предыдущее изображение'],
-  'campaign.notice': [
-    'Privāta demonstrācija. Attēli veidoti ar MI un ir ilustratīvi.',
-    'Private demo. AI-generated images are illustrative.',
-    'Закрытая демонстрация. Изображения созданы ИИ для иллюстрации.',
-  ],
+  'campaign.notice': ["Procedūras", "Treatments", "Процедуры"],
   'a11y.body': [
     'Ilustratīvs ķermeņa attēls',
     'Illustrative body photograph',
@@ -34,7 +30,7 @@ const copy = {
   'body.zoom': ['Tuvāk', 'Zoom', 'Приблизить'],
   'body.out': ['Kopskats', 'Overview', 'Общий вид'],
   'booking.choose': ['Izvēlieties…', 'Select a service…', 'Выберите услугу…'],
-  'privacy.title': ['Demonstrācijas privātums', 'Demo privacy', 'Данные и приватность'],
+  'privacy.title': ["Privātums", "Privacy", "Конфиденциальность"],
   'service.laser.description': [
     'Iepazīstiet procedūru un izvēlieties zonas, ko pārrunāt konsultācijā.',
     'Explore the procedure and choose areas to discuss at your consultation.',
@@ -66,14 +62,9 @@ const copy = {
     'Explore two approaches to massage.',
     'Познакомьтесь с двумя видами массажа.',
   ],
-  serum: [
-    'Ilustratīvs attēls. Iepakojums ir izdomāts.',
-    'Illustration with fictional packaging.',
-    'Иллюстрация с вымышленной упаковкой.',
-  ],
-  demo: ['Privāta demonstrācija', 'Private demo', 'Закрытая демонстрация'],
+  serum: ["Serums", "Serum", "Сыворотка"],
   portrait: ['Ilustratīvs portrets', 'Illustrative portrait', 'Иллюстративный портрет'],
-  concept: ['Ilustrācija', 'Concept image', 'Иллюстрация'],
+  concept: ["Skaistumkopšana", "Beauty care", "Уход"],
   ask: ['Konsultācija', 'Consultation', 'Консультация'],
   price: ['Cenas un ilgums', 'Prices and duration', 'Цены и длительность'],
   map: ['Atvērt karti', 'Open map', 'Открыть карту'],
@@ -110,11 +101,7 @@ const copy = {
   guide: ['Procedūru ceļvedis', 'Treatment guide', 'Гид по процедурам'],
   step: ['Solis', 'Step', 'Шаг'],
   selection: ['Izvēle', 'Selection', 'Выбор'],
-  'booking.demo': [
-    'Privāta demonstrācija. Studijai nekas netiek nosūtīts.',
-    'Private demo. Nothing is sent to the studio.',
-    'Закрытая демонстрация. Запрос не отправляется в студию.',
-  ],
+  'booking.demo': ["Forma nenosūta pieprasījumu studijai.", "This form does not send your request to the studio.", "Форма не отправляет запрос в студию."],
   'face.eye': [
     'Par piemērotu acu zonas kopšanu jautājiet speciālistam.',
     'Ask your specialist about care for the delicate eye area.',

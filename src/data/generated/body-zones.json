@@ -1,0 +1,96 @@
+{
+  "exclusiveGroups": [
+    [
+      "lower-legs",
+      "full-legs"
+    ]
+  ],
+  "zones": [
+    {
+      "id": "underarms",
+      "category": "laser",
+      "views": [
+        "front"
+      ],
+      "label": {
+        "en": "Underarms",
+        "lv": "Paduses",
+        "ru": "Подмышки"
+      }
+    },
+    {
+      "id": "bikini",
+      "category": "laser",
+      "views": [
+        "front"
+      ],
+      "label": {
+        "en": "Bikini area",
+        "lv": "Bikini zona",
+        "ru": "Зона бикини"
+      }
+    },
+    {
+      "id": "lower-legs",
+      "category": "laser",
+      "views": [
+        "front",
+        "back"
+      ],
+      "label": {
+        "en": "Lower legs",
+        "lv": "Apakšstilbi",
+        "ru": "Голени"
+      }
+    },
+    {
+      "id": "full-legs",
+      "category": "laser",
+      "views": [
+        "front",
+        "back"
+      ],
+      "label": {
+        "en": "Full legs",
+        "lv": "Kājas pilnībā",
+        "ru": "Ноги полностью"
+      }
+    },
+    {
+      "id": "neck",
+      "category": "massage",
+      "views": [
+        "back"
+      ],
+      "label": {
+        "en": "Neck",
+        "lv": "Kakls",
+        "ru": "Шея"
+      }
+    },
+    {
+      "id": "shoulders",
+      "category": "massage",
+      "views": [
+        "back"
+      ],
+      "label": {
+        "en": "Shoulders",
+        "lv": "Pleci",
+        "ru": "Плечи"
+      }
+    },
+    {
+      "id": "back",
+      "category": "massage",
+      "views": [
+        "back"
+      ],
+      "label": {
+        "en": "Back",
+        "lv": "Mugura",
+        "ru": "Спина"
+      }
+    }
+  ]
+}

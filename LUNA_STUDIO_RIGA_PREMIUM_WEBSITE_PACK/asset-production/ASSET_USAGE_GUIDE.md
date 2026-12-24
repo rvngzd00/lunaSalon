@@ -1,3 +1,0 @@
-# Asset usage
-
-Use manifest IDs exclusively; copy assets to public/luna or import via Vite with validated mapping. Original hero PNG is archival; use WebP in browser, mobile dedicated crop. SVGs are scalable and contain no external dependencies. Body mask coordinates use 400×660; face uses fixed intrinsic ratio 530×600. SVG masks remain overlay paths, never standalone rasterized backgrounds. Detail crops are small original pixels, not independently shot macro images. Do not use any generated portrait as real studio staff/client. Use original vectors as clearly educational or decorative art. Render generated model disclaimer near hero/face; do not imply unbranded serum is MEDER. Do not load remote reference images. No sourced LUNA photos are included.

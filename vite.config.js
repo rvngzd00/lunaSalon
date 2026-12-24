@@ -24,7 +24,7 @@ function status(server) {
 }
 export default defineConfig({
   build: { sourcemap: false },
-  plugins: [react(), { name: 'demo-status', configurePreviewServer: status }],
+  plugins: [react(), { name: 'route-status', configurePreviewServer: status }],
   server: {
     fs: {
       deny: [
@@ -32,7 +32,6 @@ export default defineConfig({
         '.env.*',
         '*.{crt,pem}',
         '**/.git/**',
-        '**/LUNA_STUDIO_RIGA_PREMIUM_WEBSITE_PACK/**',
         '**/artwork/**',
         '**/qa/**',
         '**/*.md',

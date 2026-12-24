@@ -1,0 +1,196 @@
+{
+  "face": {
+    "url": "/luna/face.webp",
+    "width": 530,
+    "height": 600
+  },
+  "detail-forehead": {
+    "url": "/luna/detail-forehead.webp",
+    "width": 240,
+    "height": 130
+  },
+  "detail-cheek": {
+    "url": "/luna/detail-cheek.webp",
+    "width": 160,
+    "height": 145
+  },
+  "detail-nose": {
+    "url": "/luna/detail-nose.webp",
+    "width": 125,
+    "height": 123
+  },
+  "detail-chin": {
+    "url": "/luna/detail-chin.webp",
+    "width": 190,
+    "height": 100
+  },
+  "detail-eye": {
+    "url": "/luna/detail-eye.webp",
+    "width": 140,
+    "height": 114
+  },
+  "anatomy": {
+    "url": "/luna/anatomy.svg",
+    "width": 800,
+    "height": 560
+  },
+  "shaved": {
+    "url": "/luna/shaved.svg",
+    "width": 800,
+    "height": 560
+  },
+  "waxed": {
+    "url": "/luna/waxed.svg",
+    "width": 800,
+    "height": 560
+  },
+  "laser-pulse": {
+    "url": "/luna/laser-pulse.svg",
+    "width": 800,
+    "height": 560
+  },
+  "serum": {
+    "url": "/luna/serum.svg",
+    "width": 900,
+    "height": 720
+  },
+  "massage-texture": {
+    "url": "/luna/massage-texture.svg",
+    "width": 900,
+    "height": 700
+  },
+  "cheek": {
+    "url": "/luna/concept-cheek.webp",
+    "width": 720,
+    "height": 720,
+    "sha256": "d543287281d4c96186aefb4c6d8e27dc31612a0ccfe22bf9b7e946c9eb59856c",
+    "fallback": "detail-cheek"
+  },
+  "chin": {
+    "url": "/luna/concept-chin.webp",
+    "width": 720,
+    "height": 720,
+    "sha256": "5868e6ff172b57889b652762ffbe5b3328ec62a01bb35ad2a8a2f954ee15805c",
+    "fallback": "detail-chin"
+  },
+  "eye": {
+    "url": "/luna/concept-eye.webp",
+    "width": 720,
+    "height": 720,
+    "sha256": "fcfa946bc5e88e5def3feeb9bce0529560b2bf1a075f0aaea18dac87be2ae42f",
+    "fallback": "detail-eye"
+  },
+  "forehead": {
+    "url": "/luna/concept-forehead.webp",
+    "width": 720,
+    "height": 720,
+    "sha256": "97fbb940d506260e3bb1eef142705078a426db29a2db7a6a099b1859d00b2d5e",
+    "fallback": "detail-forehead"
+  },
+  "linen": {
+    "url": "/luna/concept-linen.webp",
+    "width": 1200,
+    "height": 800,
+    "sha256": "d43fdfae2abeb47ddb40ce6fd3c72edd60d31481948aefb22549a315aad8d1ad",
+    "fallback": "massage-texture"
+  },
+  "nose": {
+    "url": "/luna/concept-nose.webp",
+    "width": 720,
+    "height": 720,
+    "sha256": "65da1fb754f5515d7e053f855258c5d943de8ebb0c3e34b5577b2a7b7b1b36f8",
+    "fallback": "detail-nose"
+  },
+  "drop": {
+    "url": "/luna/concept-serum.webp",
+    "width": 1200,
+    "height": 900,
+    "sha256": "5a9528c97fe9dc16ab6ab11c3ef69b689bcdf5f5c4def372366a4117c87fbedb",
+    "fallback": "serum"
+  },
+  "ritual": {
+    "url": "/luna/ritual.webp",
+    "width": 1774,
+    "height": 887
+  },
+  "ritual-mobile": {
+    "url": "/luna/ritual-mobile.webp",
+    "width": 887,
+    "height": 887
+  },
+  "ritual-thumb": {
+    "url": "/luna/ritual-thumb.webp",
+    "width": 180,
+    "height": 140
+  },
+  "release": {
+    "url": "/luna/release.webp",
+    "width": 1774,
+    "height": 887
+  },
+  "release-mobile": {
+    "url": "/luna/release-mobile.webp",
+    "width": 887,
+    "height": 887
+  },
+  "release-thumb": {
+    "url": "/luna/release-thumb.webp",
+    "width": 180,
+    "height": 140
+  },
+  "wax": {
+    "url": "/luna/wax.webp",
+    "width": 1774,
+    "height": 887
+  },
+  "wax-mobile": {
+    "url": "/luna/wax-mobile.webp",
+    "width": 887,
+    "height": 887
+  },
+  "wax-thumb": {
+    "url": "/luna/wax-thumb.webp",
+    "width": 180,
+    "height": 140
+  },
+  "precision": {
+    "url": "/luna/precision.webp",
+    "width": 1774,
+    "height": 887
+  },
+  "precision-mobile": {
+    "url": "/luna/precision-mobile.webp",
+    "width": 887,
+    "height": 887
+  },
+  "precision-thumb": {
+    "url": "/luna/precision-thumb.webp",
+    "width": 180,
+    "height": 140
+  },
+  "figure-front": {
+    "url": "/luna/figure-front.webp",
+    "width": 627,
+    "height": 1254
+  },
+  "figure-back": {
+    "url": "/luna/figure-back.webp",
+    "width": 627,
+    "height": 1254
+  },
+  "consult": {
+    "url": "/luna/consult.webp",
+    "width": 1250,
+    "height": 833
+  },
+  "still": {
+    "url": "/luna/still.webp",
+    "width": 1250,
+    "height": 833
+  },
+  "texture": {
+    "url": "/luna/texture.webp",
+    "width": 1250,
+    "height": 833
+  }
+}

@@ -1,0 +1,92 @@
+[
+  {
+    "id": "laser",
+    "category": "laser",
+    "name": {
+      "en": "Laser hair removal",
+      "lv": "Lāzerepilācija",
+      "ru": "Лазерная эпиляция"
+    }
+  },
+  {
+    "id": "meder",
+    "category": "facial",
+    "name": {
+      "en": "MEDER facial care",
+      "lv": "MEDER sejas kopšana",
+      "ru": "Уход за лицом MEDER"
+    }
+  },
+  {
+    "id": "lipo-oval",
+    "category": "facial",
+    "name": {
+      "en": "Lipo-Oval facial care",
+      "lv": "Lipo-Oval sejas kopšana",
+      "ru": "Уход Lipo-Oval"
+    }
+  },
+  {
+    "id": "hydration",
+    "category": "facial",
+    "name": {
+      "en": "Hydration care",
+      "lv": "Mitrinoša sejas kopšana",
+      "ru": "Увлажняющий уход"
+    }
+  },
+  {
+    "id": "facial-relaxation",
+    "category": "facial",
+    "name": {
+      "en": "Facial muscle relaxation care",
+      "lv": "Sejas muskuļu relaksējoša kopšana",
+      "ru": "Расслабляющий уход за лицом"
+    }
+  },
+  {
+    "id": "oil-balance",
+    "category": "facial",
+    "name": {
+      "en": "Care for oily skin",
+      "lv": "Taukainas ādas kopšana",
+      "ru": "Уход за жирной кожей"
+    }
+  },
+  {
+    "id": "sensitive",
+    "category": "facial",
+    "name": {
+      "en": "Sensitive skin care",
+      "lv": "Jutīgas ādas kopšana",
+      "ru": "Уход за чувствительной кожей"
+    }
+  },
+  {
+    "id": "waxing",
+    "category": "waxing",
+    "name": {
+      "en": "Waxing",
+      "lv": "Vaksācija",
+      "ru": "Восковая депиляция"
+    }
+  },
+  {
+    "id": "classic-massage",
+    "category": "massage",
+    "name": {
+      "en": "Classic massage",
+      "lv": "Klasiskā masāža",
+      "ru": "Классический массаж"
+    }
+  },
+  {
+    "id": "trigger-massage",
+    "category": "massage",
+    "name": {
+      "en": "Trigger point massage",
+      "lv": "Trigerpunktu masāža",
+      "ru": "Триггерный массаж"
+    }
+  }
+]

@@ -48,7 +48,6 @@ export default function Info() {
         </div>
         <figure>
           <Art loading="eager" id={studio ? 'linen' : 'still'} alt={t('concept')} />
-          <figcaption>{t('campaign.notice')}</figcaption>
         </figure>
       </section>
       {studio && <FAQ />}

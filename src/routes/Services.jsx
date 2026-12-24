@@ -95,7 +95,6 @@ export default function Services({ id }) {
           </div>
           <figure className="visual">
             <Art loading="eager" id={image} alt={t('concept')} />
-            <figcaption>{t('campaign.notice')}</figcaption>
           </figure>
           <div className="controls">
             <div className="links">
@@ -155,7 +154,6 @@ function ServiceList() {
     <section className="wrap serviceindex pad">
       <p className="eyebrow">Luna Studio Riga</p>
       <h1>{t('nav.services')}</h1>
-      <p>{t('campaign.notice')}</p>
       {Object.entries(media).map(([cat, image]) => (
         <article className="split" key={cat}>
           <figure>

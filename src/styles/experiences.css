@@ -840,3 +840,13 @@ figcaption {
   outline: 1px solid var(--deep);
   border-radius: 50%;
 }
+
+footer .site-signature {
+  display: inline-block;
+  max-width: 100%;
+  font: 600 clamp(0.6875rem, 0.65rem + 0.16vw, 0.8125rem)/1.5 system-ui, sans-serif;
+  letter-spacing: 0.09em;
+  color: inherit;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}

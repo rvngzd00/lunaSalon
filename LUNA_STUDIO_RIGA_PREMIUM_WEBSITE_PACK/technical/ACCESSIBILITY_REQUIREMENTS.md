@@ -1,3 +1,0 @@
-# Accessibility
-
-Target WCAG 2.2 AA: semantic landmarks, heading hierarchy, skip link, focus ring ≥2px, text contrast ≥4.5:1 normal and 3:1 large, meaningful controls ≥44px target preferred, keyboard equivalence for all pointers, aria-live for changes only, no duplicate labels. Mobile menu dialog traps focus, Escape closes and restores trigger. Range comparison native keyboard. SVG interactive regions accompanied by native buttons; use accessible text for all anatomy. No color-only cues. Reduced motion honored and animations pausable. Language html lang updates, correct localized metadata, no clipped text at 200% zoom. Test axe plus manual keyboard and screen-reader smoke tests. Do not claim compliance solely from automated check.

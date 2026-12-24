@@ -1,3 +1,0 @@
-# Booking flow
-
-Private demo: select service (required), zones (optional, valid by category), show localized text draft; copy via clipboard with textarea fallback. No name, phone, clinical questions, date picker, submission endpoint, storage or analytics. Copy message includes service and zones from localized labels; success says request copied, not appointment booked. Contact links user-initiated only, open Instagram profile rather than guessed booking link; use tel:+37129263634. Service change removes incompatible zone IDs. After owner approval and verified provider, add external booking link with clear handoff; do not pass health data or fabricate slots. For actual form implement consent and privacy/legal review separately.

@@ -119,7 +119,6 @@ function Header() {
           <Go to="/consultation" className="button">
             {t('cta.consult')}
           </Go>
-          <p>{t('footer.demo')}</p>
         </div>
       </dialog>
     </header>
@@ -143,9 +142,7 @@ function Footer() {
             </Go>
           </div>
         </div>
-        <small>
-          {t('footer.demo')} · {t('campaign.notice')}
-        </small>
+        <strong className="site-signature">CRAFTED BY RVNGZD®</strong>
       </div>
     </footer>
   )
