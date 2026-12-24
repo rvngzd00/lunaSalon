@@ -1,0 +1,3 @@
+# LUNA — Care in your own rhythm
+
+Proposed campaign concept: personal care in a calm, intimate editorial space, balancing tactile linen and pearl materials with clear anatomical education. No stars, galaxies, neon or floating template cards. One deliberate crescent arc provides depth; photography dominates, not UI chrome. Four visual tempos: laser = precision and layered diagram; MEDER = close-up portrait and material detail; waxing = split educational diagram; massage = quiet linen and back map. Keep body copy under 40 words per panel; show an action, not vague promises. Never describe a generated portrait as a client. Use actual studio photos only after consent.

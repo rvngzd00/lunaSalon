@@ -1,0 +1,3 @@
+# Asset rights
+
+Manifest identifies generated assets, derivatives and original vector drawings. They are concept material, not proof of actual LUNA premises, employees, devices or outcomes; confirm suitability for commercial release and rights review. All web research links are reference only; public availability does not imply redistribution permission. No third-party photos or fonts were downloaded. Font OFL files must be acquired from official repositories with licenses. Real images, staff portraits, reviews, trademarks and before/after pairs require owner approval and appropriate consent. NIH reference listed for anatomy; no NIH asset distributed.

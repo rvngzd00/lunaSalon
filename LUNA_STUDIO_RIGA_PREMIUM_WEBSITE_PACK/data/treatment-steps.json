@@ -1,0 +1,37 @@
+[
+  {
+    "id": "discover",
+    "titleKey": "journey.discover.title",
+    "bodyKey": "journey.discover.body",
+    "assetId": "journey-discover",
+    "status": "PROPOSED educational journey; laser intake/aftercare supported by S1"
+  },
+  {
+    "id": "consult",
+    "titleKey": "journey.consult.title",
+    "bodyKey": "journey.consult.body",
+    "assetId": "journey-consult",
+    "status": "PROPOSED educational journey; laser intake/aftercare supported by S1"
+  },
+  {
+    "id": "prepare",
+    "titleKey": "journey.prepare.title",
+    "bodyKey": "journey.prepare.body",
+    "assetId": "journey-prepare",
+    "status": "PROPOSED educational journey; laser intake/aftercare supported by S1"
+  },
+  {
+    "id": "treatment",
+    "titleKey": "journey.treatment.title",
+    "bodyKey": "journey.treatment.body",
+    "assetId": "journey-treatment",
+    "status": "PROPOSED educational journey; laser intake/aftercare supported by S1"
+  },
+  {
+    "id": "aftercare",
+    "titleKey": "journey.aftercare.title",
+    "bodyKey": "journey.aftercare.body",
+    "assetId": "journey-aftercare",
+    "status": "PROPOSED educational journey; laser intake/aftercare supported by S1"
+  }
+]

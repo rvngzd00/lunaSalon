@@ -1,0 +1,145 @@
+{
+  "viewBox": [
+    0,
+    0,
+    400,
+    660
+  ],
+  "silhouettePath": "M200 25 C171 25 158 48 160 77 C162 100 177 117 181 121 L179 140 C160 151 126 152 109 173 C95 192 88 231 78 266 L52 344 C48 358 48 376 58 379 C69 384 79 370 86 353 L121 277 L139 228 C145 256 146 288 138 319 C125 357 127 388 138 424 L157 502 L156 601 C155 614 145 638 154 642 L184 642 C194 634 192 614 193 599 L200 475 L207 599 C208 614 206 634 216 642 L246 642 C255 638 245 614 244 601 L243 502 L262 424 C273 388 275 357 262 319 C254 288 255 256 261 228 L279 277 L314 353 C321 370 331 384 342 379 C352 376 352 358 348 344 L322 266 C312 231 305 192 291 173 C274 152 240 151 221 140 L219 121 C223 117 238 100 240 77 C242 48 229 25 200 25Z",
+  "zones": [
+    {
+      "id": "underarms",
+      "label": {
+        "en": "Underarms",
+        "lv": "Paduses",
+        "ru": "Подмышки"
+      },
+      "point": [
+        0.33,
+        0.34
+      ],
+      "views": [
+        "front"
+      ],
+      "category": "laser",
+      "path": "M122 207 Q132 199 145 215 L140 245 Q126 240 119 231Z M278 207 Q268 199 255 215 L260 245 Q274 240 281 231Z",
+      "status": "VERIFIED historical zone"
+    },
+    {
+      "id": "bikini",
+      "label": {
+        "en": "Bikini area",
+        "lv": "Bikini zona",
+        "ru": "Зона бикини"
+      },
+      "point": [
+        0.5,
+        0.55
+      ],
+      "views": [
+        "front"
+      ],
+      "category": "laser",
+      "path": "M143 326 Q200 350 257 326 L266 368 Q233 386 200 400 Q167 386 134 368Z",
+      "status": "VERIFIED historical zone"
+    },
+    {
+      "id": "lower-legs",
+      "label": {
+        "en": "Lower legs",
+        "lv": "Apakšstilbi",
+        "ru": "Голени"
+      },
+      "point": [
+        0.41,
+        0.84
+      ],
+      "views": [
+        "front",
+        "back"
+      ],
+      "category": "laser",
+      "path": "M151 480 L193 480 L190 600 L156 600Z M207 480 L249 480 L244 600 L210 600Z",
+      "status": "VERIFIED historical zone"
+    },
+    {
+      "id": "full-legs",
+      "label": {
+        "en": "Full legs",
+        "lv": "Kājas pilnībā",
+        "ru": "Ноги полностью"
+      },
+      "point": [
+        0.59,
+        0.7
+      ],
+      "views": [
+        "front",
+        "back"
+      ],
+      "category": "laser",
+      "path": "M134 376 L191 399 L198 475 L190 600 L156 600 L157 502Z M266 376 L209 399 L202 475 L210 600 L244 600 L243 502Z",
+      "status": "VERIFIED historical zone"
+    },
+    {
+      "id": "neck",
+      "label": {
+        "en": "Neck",
+        "lv": "Kakls",
+        "ru": "Шея"
+      },
+      "point": [
+        0.5,
+        0.21
+      ],
+      "views": [
+        "back"
+      ],
+      "category": "massage",
+      "path": "M180 124 L220 124 L231 150 Q200 166 169 150Z",
+      "status": "PROPOSED preference area (not separate priced service)"
+    },
+    {
+      "id": "shoulders",
+      "label": {
+        "en": "Shoulders",
+        "lv": "Pleci",
+        "ru": "Плечи"
+      },
+      "point": [
+        0.35,
+        0.27
+      ],
+      "views": [
+        "back"
+      ],
+      "category": "massage",
+      "path": "M110 174 Q135 150 178 148 L184 172 Q145 180 134 204 L116 204Z M290 174 Q265 150 222 148 L216 172 Q255 180 266 204 L284 204Z",
+      "status": "PROPOSED preference area (not separate priced service)"
+    },
+    {
+      "id": "back",
+      "label": {
+        "en": "Back",
+        "lv": "Mugura",
+        "ru": "Спина"
+      },
+      "point": [
+        0.5,
+        0.37
+      ],
+      "views": [
+        "back"
+      ],
+      "category": "massage",
+      "path": "M150 185 Q200 170 250 185 L245 305 Q200 325 155 305Z",
+      "status": "PROPOSED preference area (not separate priced service)"
+    }
+  ],
+  "exclusiveGroups": [
+    [
+      "lower-legs",
+      "full-legs"
+    ]
+  ]
+}

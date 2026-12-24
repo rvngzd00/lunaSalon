@@ -1,0 +1,3 @@
+# Contact and booking
+
+S1 mentions Instagram Direct and profile link in October and November posts. S2/S3 list Instagram; S1 links Facebook. Use phone +371 29263634 and explicit outbound Instagram link in owner preview. Do not invent deep-link message parameters, schedules, confirmed appointments or email. Demo booking collects only service/zone preferences in memory and offers Copy request; no data is sent. Show contact details separately with user-initiated external navigation. Activate direct booking only after owner supplies actual provider URL and consents to integration. Hours conflict; no opening-now badge.

@@ -1,0 +1,3 @@
+# Final gates
+
+1. Evidence: approved data policy, no unverified services or historic prices visible. 2. Design: coherent premium editorial concept, no generic template, visually inspected screenshots. 3. Interaction: all active features tested, fallback honesty. 4. Responsive: every requested viewport tested, no overflow. 5. Accessibility and performance: record real measurements and issues. 6. Build: npm run build succeeds, preview routes load and no broken assets. 7. Delivery: README, commands, limitations, actual test evidence. Mark owner approvals, missing macro/GLB/real photos as unresolved; distinguish private demo ready from public launch ready. Fix failures before claiming completion.

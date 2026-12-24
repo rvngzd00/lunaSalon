@@ -1,0 +1,28 @@
+{
+  "matrixChecks": 798,
+  "issues": [],
+  "e2e": {
+    "startTime": "2026-12-18T02:51:36.819Z",
+    "duration": 79516.034,
+    "expected": 39,
+    "skipped": 6,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "interactionWidths": 12,
+  "axePages": 12,
+  "medianMobile": {
+    "performance": 96,
+    "accessibility": 100,
+    "lcp": 2780.2177999999994,
+    "cls": 0.006935752651616851,
+    "tbt": 0,
+    "transfer": 860232
+  },
+  "screenshots": {
+    "matrix": 294,
+    "full": 114,
+    "sections": 330,
+    "states": 47
+  }
+}

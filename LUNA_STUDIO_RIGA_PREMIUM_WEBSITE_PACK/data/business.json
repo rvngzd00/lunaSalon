@@ -1,0 +1,71 @@
+{
+  "name": "LUNA STUDIO RIGA",
+  "address": "Krišjāņa Valdemāra iela 97, Rīga, LV-1013, Latvia",
+  "phone": "+37129263634",
+  "instagram": "https://www.instagram.com/luna.studio.riga/",
+  "facebook": "https://www.facebook.com/101383276098286/",
+  "verifiedFields": {
+    "name": [
+      "S1",
+      "S2",
+      "S3"
+    ],
+    "address": [
+      "S1",
+      "S2",
+      "S3"
+    ],
+    "phone": [
+      "S1",
+      "S2"
+    ],
+    "instagram": [
+      "S2",
+      "S3",
+      "S10"
+    ],
+    "facebook": [
+      "S1"
+    ]
+  },
+  "email": null,
+  "legalEntity": null,
+  "officialLogo": null,
+  "equipmentModel": null,
+  "bookingProvider": null,
+  "bookingUrl": null,
+  "bookingEvidence": "Direct messages and profile link mentioned in October/November 2026 posts (S1). Provider and live link not resolved.",
+  "hours": null,
+  "hoursCandidates": [
+    {
+      "source": "S2",
+      "monFri": "10:00–20:00",
+      "sat": "10:00–17:00",
+      "sun": "closed"
+    },
+    {
+      "source": "S1",
+      "allDays": "10:00–20:00"
+    }
+  ],
+  "ratingSnapshot": {
+    "value": 5.0,
+    "count": 81,
+    "source": "S2",
+    "status": "UNVERIFIED for publication; third-party Google-derived snapshot 2026-12-16"
+  },
+  "teamLeads": [
+    {
+      "name": "Evgenia",
+      "role": "massage specialist mentioned 2026-10-01",
+      "source": "S1",
+      "publish": false
+    }
+  ],
+  "independentSite": {
+    "status": "UNVERIFIED",
+    "note": "No dedicated site identified in searches; directories point to social profiles. Absence not proven."
+  },
+  "mode": "private-sales-demo",
+  "ownerApproved": false
+}

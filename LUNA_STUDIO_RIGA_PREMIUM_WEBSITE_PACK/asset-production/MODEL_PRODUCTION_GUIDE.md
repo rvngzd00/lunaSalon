@@ -1,0 +1,3 @@
+# Model production
+
+No GLB is supplied. Prefer an owner/medical-reviewed model or create original layered mesh from the 2.5D schematic and SID references. Export glTF2 with separate named meshes epidermis, dermis, subcutis, follicle, shaft, sebaceous; PBR materials, UV textures 1024–2048, consistent scale, no clinical precision claim. Inspect topology, tissue continuity and layer relations; no primitives-only final. Include license and screenshot. Use Draco/Meshopt only if compatible and tested; model budget ≤2MB preferred. If not feasible ship the SVG lab as an honestly labeled functional 2.5D experience, not a fake 3D canvas.

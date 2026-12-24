@@ -1,0 +1,33 @@
+{
+  "currency": "EUR",
+  "current": [],
+  "historical": [
+    {
+      "zones": [
+        "bikini",
+        "underarms"
+      ],
+      "amount": 69
+    },
+    {
+      "zones": [
+        "bikini",
+        "underarms",
+        "lower-legs"
+      ],
+      "amount": 99
+    },
+    {
+      "zones": [
+        "bikini",
+        "underarms",
+        "full-legs"
+      ],
+      "amount": 129
+    }
+  ],
+  "historicalSource": "S1, 2026-10-05 and 2026-10-20",
+  "historicalExpires": "2026-10-31",
+  "historicalPublicEnabled": false,
+  "policy": "No current price verified. Ask studio; do not add historical amounts or estimate service fees."
+}

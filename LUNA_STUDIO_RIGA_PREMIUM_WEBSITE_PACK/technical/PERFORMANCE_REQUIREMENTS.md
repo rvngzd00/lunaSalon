@@ -1,0 +1,3 @@
+# Performance
+
+Targets (not measured yet): Lighthouse mobile ≥90 performance/accessibility ideally ≥95 accessibility, LCP ≤2.5s, CLS ≤0.1, INP ≤200ms field target. Test local production build with mobile throttling 3 runs, median; INP requires field data, use TBT and browser interaction timings as lab proxy. Hero eager fetchpriority high, reserve dimensions, below fold lazy/async decode, WebP + sizes, route chunking; no external image hotlinks. Initial compressed JS budget 200KB excluding lazy lab; hero image ≤350KB preferred; track total transfer. WebGL separate lazy chunk, cap DPR, suspend offscreen and dispose. No forced long animation delaying interaction. Record exact metrics, environment and exceptions, not invented scores.

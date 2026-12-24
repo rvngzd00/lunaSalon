@@ -1,0 +1,67 @@
+[
+  {
+    "id": "forehead",
+    "label": {
+      "en": "Forehead",
+      "lv": "Piere",
+      "ru": "Лоб"
+    },
+    "x": 0.43,
+    "y": 0.22,
+    "detailAsset": "detail-forehead",
+    "serviceExample": "hydration",
+    "association": "PROPOSED informational link, not diagnosis"
+  },
+  {
+    "id": "cheek",
+    "label": {
+      "en": "Cheek",
+      "lv": "Vaigs",
+      "ru": "Щека"
+    },
+    "x": 0.68,
+    "y": 0.57,
+    "detailAsset": "detail-cheek",
+    "serviceExample": "sensitive",
+    "association": "PROPOSED informational link, not diagnosis"
+  },
+  {
+    "id": "nose",
+    "label": {
+      "en": "Nose",
+      "lv": "Deguns",
+      "ru": "Нос"
+    },
+    "x": 0.42,
+    "y": 0.52,
+    "detailAsset": "detail-nose",
+    "serviceExample": "oil-balance",
+    "association": "PROPOSED informational link, not diagnosis"
+  },
+  {
+    "id": "chin",
+    "label": {
+      "en": "Chin",
+      "lv": "Zods",
+      "ru": "Подбородок"
+    },
+    "x": 0.48,
+    "y": 0.83,
+    "detailAsset": "detail-chin",
+    "serviceExample": "lipo-oval",
+    "association": "PROPOSED informational link, not diagnosis"
+  },
+  {
+    "id": "eye",
+    "label": {
+      "en": "Eye area",
+      "lv": "Acu zona",
+      "ru": "Область вокруг глаз"
+    },
+    "x": 0.57,
+    "y": 0.36,
+    "detailAsset": "detail-eye",
+    "serviceExample": "facial-relaxation",
+    "association": "PROPOSED informational link, not diagnosis"
+  }
+]

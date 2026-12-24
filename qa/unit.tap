@@ -1,0 +1,43 @@
+
+> test
+> npm run prepare:data && node --test tests/unit/*.test.js
+
+
+> prepare:data
+> node scripts/prepare.js
+
+93 source files verified, 26 assets, 158 keys per locale, 10 enabled services
+TAP version 13
+# Subtest: all locale keys and nested values available
+ok 1 - all locale keys and nested values available
+  ---
+  duration_ms: 1.315417
+  type: 'test'
+  ...
+# Subtest: only enabled entries cross the adapter
+ok 2 - only enabled entries cross the adapter
+  ---
+  duration_ms: 0.371334
+  type: 'test'
+  ...
+# Subtest: zone toggle, exclusivity, clear and service change
+ok 3 - zone toggle, exclusivity, clear and service change
+  ---
+  duration_ms: 0.129791
+  type: 'test'
+  ...
+# Subtest: matching facial artwork has a native fallback
+ok 4 - matching facial artwork has a native fallback
+  ---
+  duration_ms: 0.145375
+  type: 'test'
+  ...
+1..4
+# tests 4
+# suites 0
+# pass 4
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 70.709792

@@ -1,0 +1,50 @@
+{
+  "/": {
+    "passes": 42,
+    "violations": []
+  },
+  "/services": {
+    "passes": 38,
+    "violations": []
+  },
+  "/experience": {
+    "passes": 45,
+    "violations": []
+  },
+  "/services/meder": {
+    "passes": 40,
+    "violations": []
+  },
+  "/services/laser": {
+    "passes": 42,
+    "violations": []
+  },
+  "/services/trigger-massage": {
+    "passes": 40,
+    "violations": []
+  },
+  "/services/waxing": {
+    "passes": 43,
+    "violations": []
+  },
+  "/consultation": {
+    "passes": 41,
+    "violations": []
+  },
+  "/prices": {
+    "passes": 37,
+    "violations": []
+  },
+  "/privacy": {
+    "passes": 35,
+    "violations": []
+  },
+  "/studio": {
+    "passes": 39,
+    "violations": []
+  },
+  "/contact": {
+    "passes": 38,
+    "violations": []
+  }
+}
