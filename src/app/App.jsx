@@ -142,7 +142,7 @@ function Footer() {
             </Go>
           </div>
         </div>
-        <strong className="site-signature">CRAFTED BY RVNGZD®</strong>
+        <strong className="site-signature"><a className="creator-link" href="https://rvngzd.com/" target="_blank" rel="noopener noreferrer">CRAFTED BY RVNGZD ©</a></strong>
       </div>
     </footer>
   )
